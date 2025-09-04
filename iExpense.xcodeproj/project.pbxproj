@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		27BD494F2E6959CE00B1A3EC /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 27BD494E2E6959CE00B1A3EC /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2793EF5B2E64A4C0007940F5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		2793EF4D2E64A4BE007940F5 /* iExpense.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iExpense.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2793EF5A2E64A4C0007940F5 /* iExpenseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iExpenseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2793EF642E64A4C0007940F5 /* iExpenseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iExpenseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		27BD494E2E6959CE00B1A3EC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +48,11 @@
 		2793EF672E64A4C0007940F5 /* iExpenseUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = iExpenseUITests;
+			sourceTree = "<group>";
+		};
+		27BD49502E6959E000B1A3EC /* assets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = assets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +85,8 @@
 		2793EF442E64A4BE007940F5 = {
 			isa = PBXGroup;
 			children = (
+				27BD49502E6959E000B1A3EC /* assets */,
+				27BD494E2E6959CE00B1A3EC /* README.md */,
 				2793EF4F2E64A4BE007940F5 /* iExpense */,
 				2793EF5D2E64A4C0007940F5 /* iExpenseTests */,
 				2793EF672E64A4C0007940F5 /* iExpenseUITests */,
@@ -109,6 +121,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				2793EF4F2E64A4BE007940F5 /* iExpense */,
+				27BD49502E6959E000B1A3EC /* assets */,
 			);
 			name = iExpense;
 			packageProductDependencies = (
@@ -212,6 +225,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				27BD494F2E6959CE00B1A3EC /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
